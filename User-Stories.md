@@ -22,5 +22,5 @@
 ## Log Out
 * As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
 * While on any page of the site:
-* I can log out of my account and be redirected to the Spotifrog landing page
+* I can log out of my account and be redirected to the Frogsy landing page
 * So I may easily log out to keep my information secure.
