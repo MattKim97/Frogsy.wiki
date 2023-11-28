@@ -1,0 +1,1 @@
+![Database schema](https://gyazo.com/0aaad708ac858c7fea68228825db3b70)
