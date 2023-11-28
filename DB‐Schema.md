@@ -1,1 +1,1 @@
-![Database schema](https://gyazo.com/0aaad708ac858c7fea68228825db3b70)
+![db_diagram](https://github.com/MattKim97/Frogsy/assets/135079693/d8d73a6b-84bb-4a21-8f44-f5a3a625800d)
