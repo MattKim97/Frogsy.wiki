@@ -18,7 +18,7 @@
 * As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the log-in form to allow me to visit the site as a guest without needing to sign up or have an official login.
 * When I'm on the log-in form:
 * I can click on a Demo User button to log me in and allow me access as a normal user.
-## So I may test the site's features and functionality without needing to stop and enter credentials.
+* I may test the site's features and functionality without needing to stop and enter credentials.
 ## Log Out
 * As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
 * While on any page of the site:
