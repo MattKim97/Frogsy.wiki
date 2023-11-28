@@ -24,3 +24,13 @@
 * While on any page of the site:
 * I can log out of my account and be redirected to the Frogsy landing page
 * So I may easily log out to keep my information secure.
+## Frogs
+* As a unlogged-in visitor, I should also be able to view a list of all Frogs available on the site, so I browse through all frogs
+* As a logged-in user I want to upload Frogs that I want to sell
+* As a logged-in user I want the remove Frogs that I have for sale
+## Shopping Cart
+* As a logged-in user I want to be able to add frogs I want to buy to the shopping cart
+* As a logged-in user I want to be able to checkout and complete a transaction with all frogs I have in my cart
+* As a logged-in user I want to be able add or remove frogs whenever I like from my shopping cart
+* As a logged-in user I want to be restricted from buying frogs that are not in stock
+* As a logged-in user I want to see the total number of orders I have placed
