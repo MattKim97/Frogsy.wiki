@@ -1,1 +1,2 @@
-![db_diagram](https://github.com/MattKim97/Frogsy/assets/135079693/3c1471ef-3a3c-4588-9c68-7cf02a15a26e)
+
+![updated DB](https://github.com/MattKim97/Frogsy/assets/135079693/ad4c5bed-085e-486d-8f81-cae32e0aae21)
