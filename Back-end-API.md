@@ -24,7 +24,7 @@ All back-end routes begin with "/api".
     - "/api/frogs/new" POST
         - creates and returns new frog
 
-* ShoppingCart- Playlist routes begin with "/api/cart"
+* ShoppingCart- cart routes begin with "/api/cart"
     - "/api/cart/" GET
         - returns the shopping cart
     - "/api/cart/<int:orderItemId>"
