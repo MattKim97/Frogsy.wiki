@@ -15,6 +15,8 @@ All back-end routes begin with "/api".
 - Frogs- frogs routes begin with "/api/frogs"
     - "/api/frogs/" GET
         - returns all frogs
+- "/api/frogs/<:category>" GET
+        - returns all frogs for that category
     - "/api/frogs/<int:frogId>"
         - GET returns frogs with the given id
         - PUT updates and returns the given frog
