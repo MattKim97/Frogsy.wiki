@@ -2,6 +2,6 @@
 
 ## Reviews
 
-## Favorites
-
 ## Search
+
+## Favorites
