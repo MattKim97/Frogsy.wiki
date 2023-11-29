@@ -28,9 +28,9 @@ All back-end routes begin with "/api".
     - "/api/cart/" GET
         - returns the shopping cart
     - "/api/cart/<int:orderItemId>"
-        - returns the specified playlist
+        - returns the specified item in the cart
     - "/api/cart/add" POST
-        - adds a order_item to cart
+        - adds a orderItem to cart
     - "/api/cart/<int:orderItemId>" PUT
         - PUT updates and returns the specified orderItem
         - DELETE deletes a orderItem and returns the id
