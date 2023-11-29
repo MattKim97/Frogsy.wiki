@@ -24,12 +24,39 @@
 * While on any page of the site:
 * I can log out of my account and be redirected to the Frogsy landing page
 * So I may easily log out to keep my information secure.
-## Frogs
-* As a unlogged-in visitor, I should also be able to view a list of all Frogs available on the site, so I can browse through all frogs
-* As a logged-in user I want to upload Frogs that I want to sell
-* As a logged-in user I want the remove Frogs that I have for sale if I don't want to sell them anymore
+## Viewing all Frogs
+* On the /frogs
+* As a unlogged-in visitor, I should also be able to view a list of all Frogs available on the site, so I can browse through all frogs by navigating to the all frogs button (or landing page)
+## Viewing Frogs by category
+* On the /frogs/category
+* As a unlogged-in visitor, I should also be able to view a list of all Frogs by category available on the site. By clicking on the category button
+## Viewing a Frog's details
+* On the /frogs/:frogId
+* As a unlogged-in visitor, I should be able to view the details of a Frog on the site by clicking on the Frog I am interested in
+## Create a Frog
+* On the /frogs/new
+* As a logged-in user I want to upload Frogs that I want to sell by clicking the sell a Frog button 
+## Update a Frog
+* On the /frogs/:frogId
+* As a logged-in user that owns the Frog, I want to be able to update the frog's details by clicking the edit button associated with the Frog
+## Delete a Frog
+* On the /frogs/:frogId
+* As a logged-in user I want the remove Frogs that I have for sale if I don't want to sell them anymore by clicking the delete button associated with the Frog
+
 ## Shopping Cart
+* On the /cart
+## Add a frog to shopping cart
 * As a logged-in user I want to be able to add frogs I want to buy to the shopping cart
+* Navigating to a frog i want to buy page and then clicking add to cart button
+
+## Checkout
 * As a logged-in user I want to be able to checkout and complete a transaction with all frogs I have in my cart
+* By clicking the check-out my cart button
+
+## Update my shopping cart
 * As a logged-in user I want to be able add or remove frogs whenever I like from my shopping cart
+* By removing or adding items from my cart through a remove button or add through the frog's details page
+
+## Restrictions
 * As a logged-in user I want to be restricted from buying frogs that are not in stock
+* Can not buy more than what is it stock as well
