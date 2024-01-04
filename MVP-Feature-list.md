@@ -29,3 +29,6 @@
 4. Users should not be able to add products that are sold out to their cart
 
 
+## 3. AWS
+
+1. AWS implementation for all images site-wide
